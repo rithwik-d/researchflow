@@ -2,6 +2,8 @@
 
 A local academic proposal register for reviewers who need to distinguish overdue work from completed decisions. The fictional starting register contains 2,400 proposals across eight departments. With the due date cutoff set to December 31, 2025, there are 171 active proposals requiring follow-up.
 
+![Proposal register and follow-up counts by stage](preview.png)
+
 ## Run the demo
 
 Use Node.js 24 or later with built-in SQLite. No dependencies or installation step are needed. Some Node releases print an experimental SQLite warning.
