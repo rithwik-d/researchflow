@@ -1,20 +1,95 @@
 <!doctype html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>ResearchFlow · Proposal register</title><link rel="stylesheet" href="/style.css"><script type="module" src="/app.js"></script></head>
-<body><header><div class="wrap"><b><svg width="33" height="33" viewBox="0 0 34 34" fill="none" stroke="#a5e5dd" stroke-width="3" aria-hidden="true"><circle cx="7" cy="8" r="4"/><circle cx="27" cy="17" r="4"/><circle cx="7" cy="26" r="4"/><path d="M11 8C19 8 15 17 23 17M11 26C19 26 15 17 23 17"/></svg>ResearchFlow</b><span>Office of Research</span><small>Local demo &nbsp; / &nbsp; Synthetic records</small></div></header>
-<main class="wrap"><div class="line"><div><h1>Proposal register</h1><p id="summary" aria-live="polite"></p></div><button class="primary" id="new">＋ New proposal</button></div>
-<div id="stages"></div>
-<form id="filters"><label>Search<input name="q" placeholder="Title or ID" maxlength="140"></label><label>Department<select name="department"><option value="">All departments</option></select></label><label>Due date cutoff<input type="date" name="asOf" required></label>
-<label class="toggle"><input type="checkbox" name="follow" value="1">Follow-up only</label><button>Apply</button><button type="button" id="reset">Reset</button></form>
-<section><div class="scroll"><table><thead><tr><th>ID</th><th>Proposal</th><th>Department</th><th>Stage</th><th>Due date</th><th>Action</th></tr></thead><tbody></tbody></table></div>
-<div class="line pager"><span id="page"></span><div><button id="prev">Previous</button> <button id="next">Next</button></div></div></section>
-<p>Follow-up includes active proposals due before the cutoff. Select a stage to filter, or open a proposal to see its history.</p></main>
-<dialog><div class="line"><h2 id="heading"></h2><button id="close" aria-label="Close">✕</button></div><p id="context"></p>
-<form id="edit">
-<label>Proposal title<input name="title" required minlength="3" maxlength="140"></label>
-<label>Department<select name="department"></select></label>
-<label>Next stage<select name="stage"></select></label>
-<label>Due date<input name="due" type="date" required></label>
-<label>Reviewer<input name="actor" required maxlength="60"></label>
-<label>Reason for change<textarea name="note" required maxlength="400"></textarea></label>
-<p role="alert" id="error"></p><button class="primary" id="save">Save</button></form>
-<div id="history"></div></dialog></body></html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>ResearchFlow · Proposal register</title>
+    <link rel="stylesheet" href="/style.css" />
+    <script type="module" src="/app.js"></script>
+  </head>
+  <body>
+    <header>
+      <div class="wrap">
+        <b
+          ><svg
+            width="33"
+            height="33"
+            viewBox="0 0 34 34"
+            fill="none"
+            stroke="#a5e5dd"
+            stroke-width="3"
+            aria-hidden="true"
+          >
+            <circle cx="7" cy="8" r="4" />
+            <circle cx="27" cy="17" r="4" />
+            <circle cx="7" cy="26" r="4" />
+            <path d="M11 8C19 8 15 17 23 17M11 26C19 26 15 17 23 17" /></svg
+          >ResearchFlow</b
+        ><span>Office of Research</span><small>Local demo &nbsp; / &nbsp; Synthetic records</small>
+      </div>
+    </header>
+    <main class="wrap">
+      <div class="line">
+        <div>
+          <h1>Proposal register</h1>
+          <p id="summary" aria-live="polite"></p>
+        </div>
+        <button class="primary" id="new">＋ New proposal</button>
+      </div>
+      <div id="stages"></div>
+      <form id="filters">
+        <label>Search<input name="q" placeholder="Title or ID" maxlength="140" /></label
+        ><label
+          >Department<select name="department">
+            <option value="">All departments</option>
+          </select></label
+        ><label>Due date cutoff<input type="date" name="asOf" required /></label>
+        <label class="toggle"><input type="checkbox" name="follow" value="1" />Follow-up only</label
+        ><button>Apply</button><button type="button" id="clearFilters">Reset</button>
+      </form>
+      <section>
+        <div class="scroll">
+          <table>
+            <thead>
+              <tr>
+                <th>ID</th>
+                <th>Proposal</th>
+                <th>Department</th>
+                <th>Stage</th>
+                <th>Due date</th>
+                <th>Action</th>
+              </tr>
+            </thead>
+            <tbody></tbody>
+          </table>
+        </div>
+        <div class="line pager">
+          <span id="page"></span>
+          <div><button id="prev">Previous</button> <button id="next">Next</button></div>
+        </div>
+      </section>
+      <p>
+        Follow-up includes active proposals due before the cutoff. Select a stage to filter, or open
+        a proposal to see its history.
+      </p>
+    </main>
+    <dialog>
+      <div class="line">
+        <h2 id="heading"></h2>
+        <button id="close" aria-label="Close">✕</button>
+      </div>
+      <p id="context"></p>
+      <form id="edit">
+        <label>Proposal title<input name="title" required minlength="3" maxlength="140" /></label>
+        <label>Department<select name="department"></select></label>
+        <label>Next stage<select name="stage"></select></label>
+        <label>Due date<input name="due" type="date" required /></label>
+        <label>Reviewer<input name="actor" required maxlength="60" /></label>
+        <label>Reason for change<textarea name="note" required maxlength="400"></textarea></label>
+        <p role="alert" id="error"></p>
+        <button class="primary" id="save">Save</button>
+      </form>
+      <div id="history"></div>
+    </dialog>
+  </body>
+</html>
